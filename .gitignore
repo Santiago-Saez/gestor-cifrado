@@ -1,0 +1,8 @@
+# secmgr: nunca commitear privadas ni temporales en claro
+*.priv
+*.key
+secrets.dec.yaml
+*.dec.yaml
+/tmp/opencode/
+.secmgr-tmp/
+__pycache__/

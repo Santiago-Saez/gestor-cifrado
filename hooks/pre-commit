@@ -1,0 +1,4 @@
+#!/bin/sh
+# SECMGR pre-commit: impide subir secretos en claro.
+# Instalado por `secmgr install-hook`. No editar a mano.
+exec secmgr check "$@"
